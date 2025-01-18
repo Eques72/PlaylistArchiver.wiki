@@ -1,9 +1,9 @@
 ![Logo](https://github.com/Eques72/PlaylistArchiver/blob/main/resources/YtArchLogo.png)
 ***
 
-1. [What Is Playlist Archiver?](https://github.com/Eques72/PlaylistArchiver/wiki#what-is-playlist-archiver?)
-2. [What Is Playlist Archiver For?](https://github.com/Eques72/PlaylistArchiver/wiki#what-is-playlist-archiver-for?)
-3. [What Problem Does Playlist Archiver Solve?](https://github.com/Eques72/PlaylistArchiver/wiki#what-problem-does-playlist-archiver-solve?)
+1. [What Is Playlist Archiver?](https://github.com/Eques72/PlaylistArchiver/wiki/Home#what-is-playlist-archiver?)
+2. [What Is Playlist Archiver For?](https://github.com/Eques72/PlaylistArchiver/wiki/Home#what-is-playlist-archiver-for?)
+3. [What Problem Does Playlist Archiver Solve?](https://github.com/Eques72/PlaylistArchiver/wiki/Home#what-problem-does-playlist-archiver-solve?)
 
 ---
 
