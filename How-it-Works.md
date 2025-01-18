@@ -65,3 +65,22 @@ Exports the specified playlist to Spotify. Returns the number of songs successfu
 ### `reset()`
 Resets the state of the `PlaylistManager` by clearing all loaded playlists and resetting the internal state to free.
 
+# Parser Class
+The `PlaylistResponseParser` class provides methods for parsing and transforming YouTube playlist and video metadata into structured format. It allows program to extract information from API responses.
+
+## Public Methods
+### `parse_single_video(video_data: dict, included_params: dict) -> dict`
+Parses metadata for a single video from the provided video data. This includes fields like video ID, title, position, based on the `included_params` dictionary.
+
+### `parse_response_body(items_data: dict, included_params: dict) -> list`
+Processes a collection of video data (contained in `items_data`) and returns a list of parsed videos. Each video's metadata is parsed based on the parameters specified in `included_params`.
+
+### `parse_response_header(playlistInfo: dict, included_params: dict, included_video_params: dict) -> dict`
+Extracts and structures metadata from a playlist's header, such as its ID, title, description, and item count. This method also includes details about which playlist and video parameters are active, based on `included_params` and `included_video_params`.
+
+### `join_header_and_body(header: dict, body: list) -> dict`
+Combines the parsed playlist header and body into a single dictionary. The resulting structure contains a `header` key for playlist metadata and a `body` key for the list of parsed videos.
+
+### `deserialize_playlist_includes(headerInfo: dict) -> tuple`
+Converts the serialized `included_playlist_params` and `included_video_params` from a playlist's header back into their boolean forms. This method ensures that parameters can be used programmatically in subsequent operations.
+
