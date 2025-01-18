@@ -1,5 +1,6 @@
 # General
-Playlist Archiver works by utilizing the YouTube Data API to retrieve metadata from playlists. It parses playlist URLs to extract IDs and fetches data, which is then serialized and saved locally in structured JSON files. JSON files are deserialized when needed. The program uses the Spotify API to export playlists by creating new Spotify playlists and matching YouTube songs to Spotify tracks. 
+Playlist Archiver works by utilizing the YouTube Data API to retrieve metadata from playlists. It parses playlist URLs to extract IDs and fetches data, which is then serialized and saved locally in structured JSON files. JSON files are deserialized when needed. The program uses the Spotify API to export playlists by creating new Spotify playlists and matching YouTube songs to Spotify tracks.  
+Backend of the application is generally represented by classes listed bellow. Code responsible for GUI and CLI will not be described here.  
 
 1. [Caller Class](https://github.com/Eques72/PlaylistArchiver/wiki/How-it-Works#caller-class)
 2. [Playlist Manager Class](https://github.com/Eques72/PlaylistArchiver/wiki/How-it-Works#playlist-manager-class)
