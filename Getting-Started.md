@@ -1,7 +1,7 @@
 # Contents
-1. [Getting Program](https://github.com/Netflix/Hystrix/wiki/Getting-Started#getting-program)
-2. [Obtaining API Keys](https://github.com/Netflix/Hystrix/wiki/Getting-Started#obtaining-api-keys)
-3. [Dependencies](https://github.com/Netflix/Hystrix/wiki/Getting-Started#dependencies)
+1. [Getting Program](https://github.com/Eques72/PlaylistArchiver/wiki/Getting-Started#getting-program)
+2. [Obtaining API Keys](https://github.com/Eques72/PlaylistArchiver/wiki/Getting-Started#obtaining-api-keys)
+3. [Dependencies](https://github.com/Eques72/PlaylistArchiver/wiki/Getting-Started#dependencies)
 4. [Configuration](https://github.com/Eques72/PlaylistArchiver/wiki/Getting-Started#configuration)
 
 # Getting the Program
