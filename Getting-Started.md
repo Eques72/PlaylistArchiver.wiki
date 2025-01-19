@@ -25,6 +25,10 @@ Before using this application, one must obtain some developer API keys.
 - [Google API Client](https://pypi.org/project/google-api-python-client/) version 2.159.0,
 - [Spotipy](https://pypi.org/project/spotipy/) version 2.25.0,
 - [python-dotenv](https://pypi.org/project/python-dotenv/) version 1.0.0,
+### Installing dependencies
+```bash
+pip install -r requirements.txt
+```
 
 # Configuration
 Your .env file should be located in the same place as [.env_template](https://github.com/Eques72/PlaylistArchiver/blob/main/.env_template).  
